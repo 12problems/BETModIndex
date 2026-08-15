@@ -1,0 +1,15 @@
+{
+  "title": "JokerDisplay",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": [
+    "Quality of Life"
+  ],
+  "author": "nh6574",
+  "repo": "https://github.com/nh6574/JokerDisplay",
+  "downloadURL": "https://github.com/nh6574/JokerDisplay/archive/refs/tags/v1.10.7.zip",
+  "folderName": "JokerDisplay",
+  "version": "1.10.7",
+  "automatic-version-check": true,
+  "last-updated": 1775856852
+}
