@@ -1,0 +1,16 @@
+{
+  "id": "wimf",
+  "title": "What's In My Fool",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": [
+    "Quality of Life"
+  ],
+  "author": "colonthreeing",
+  "repo": "https://github.com/colonthreeing/WhatsInMyFool",
+  "downloadURL": "https://github.com/colonthreeing/WhatsInMyFool/archive/refs/heads/main.zip",
+  "folderName": "WhatsInMyFool",
+  "version": "1.0.0",
+  "automatic-version-check": true,
+  "last-updated": 1778630153
+}
