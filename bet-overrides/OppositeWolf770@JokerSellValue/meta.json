@@ -1,0 +1,15 @@
+{
+  "title": "JokerSellValue",
+  "requires-steamodded": true,
+  "requires-talisman": false,
+  "categories": [
+    "Quality of Life"
+  ],
+  "author": "OppositeWolf770",
+  "repo": "https://github.com/OppositeWolf770/JokerSellValue",
+  "downloadURL": "https://github.com/OppositeWolf770/JokerSellValue/archive/refs/tags/v1.3.0.zip",
+  "folderName": "JokerSellValue",
+  "version": "1.3.0",
+  "automatic-version-check": true,
+  "last-updated": 1765415013
+}
